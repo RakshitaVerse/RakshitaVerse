@@ -143,9 +143,13 @@ I enjoy combining logic with creativity — from designing interfaces to buildin
 <img src="https://img.shields.io/badge/C++-DSA-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
-<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif"
-     width="340"
-     alt="Girl coding animation"/>
+<p align="center">
+  <img
+    src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif"
+    width="400"
+    alt="Coding in Peace"
+  />
+</p>
 
 <p align="center">
 <i>Debugging today. Developing tomorrow. Dreaming always.</i>

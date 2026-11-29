@@ -45,7 +45,7 @@
     </td>
     <td width="42%" align="center" valign="middle">
 
-<img src="./assets/avatar.png" width="185" alt="Rakshita's cyberpunk illustrated avatar" style="border-radius: 50%; border: 3px solid #22d3ee; box-shadow: 0 0 24px #ff4fd8;" />
+<img src="avatar.png" width="185" alt="Rakshita's cyberpunk illustrated avatar" style="border-radius: 50%; border: 3px solid #22d3ee; box-shadow: 0 0 24px #ff4fd8;" />
 
 <p><strong>Web Developer · Designer · Artist &amp; Poet</strong></p>
 

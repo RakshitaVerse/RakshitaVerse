@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.png" width="100%" alt="Neon cyberpunk banner for Rakshita's GitHub profile" />
+<img src=".header.png" width="100%" alt="Neon cyberpunk banner for Rakshita's GitHub profile" />
 
 <h1>👋 Hi, I'm Rakshita</h1>
 

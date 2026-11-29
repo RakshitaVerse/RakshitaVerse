@@ -134,9 +134,7 @@
 
 
 <br/><br/>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RakshitaVerse&amp;theme=radical&amp;column=6&amp;row=1&amp;margin-w=12&amp;margin-h=8" alt="GitHub trophies" />
-</p>
+
 </div>
 
 ---

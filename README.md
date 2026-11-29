@@ -1,140 +1,156 @@
-# 👩🏻‍💻 Hey, I'm Rakshita Gupta!
+ <!-- HEADER -->
+<p align="center">
+  <img src="./assets/header.gif" width="100%" alt="RakshitaVerse Banner"/>
+</p>
 
-### `Frontend Developer` · `Creative Thinker` · `Tech Enthusiast`
+<h1 align="center">RAKSHITA GUPTA</h1>
 
-Building ideas into interactive experiences, one line of code at a time.
-
-I enjoy creating responsive web applications, experimenting with modern technologies, solving problems, and turning concepts into functional digital experiences.
+<h3 align="center">
+  ⚡ Developer by curiosity. Creator by passion.
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RakshitaVerse&label=PROFILE%20VIEWS&color=E50914&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/RakshitaVerse?label=Followers&style=for-the-badge&color=181717" alt="GitHub followers"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=E50914&center=true&vCenter=true&width=600&lines=Frontend+Developer+in+Progress;Turning+Ideas+Into+Interactive+Experiences;Building.+Learning.+Experimenting.;A+Little+Creative%2C+A+Lot+Curious." alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-rakshiverse.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-E50914?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/RakshitaVerse?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-Explore%20All-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RakshitaVerse&style=flat-square&color=E50914&label=PROFILE+VIEWS"/>
+  <img src="https://img.shields.io/github/followers/RakshitaVerse?style=flat-square&color=E50914&label=FOLLOWERS"/>
 </p>
 
 ---
 
-## ⚡ About Me
+<h2 align="center">✦ &nbsp; A LITTLE ABOUT ME &nbsp; ✦</h2>
 
-```javascript
-const rakshita = {
-    education: "BCA Student",
-    role: "Aspiring Frontend Developer",
-    interests: [
-        "Web Development",
-        "UI/UX Design",
-        "Problem Solving",
-        "Creative Coding"
-    ],
-    currentlyLearning: [
-        "React.js",
-        "Node.js",
-        "C++ DSA"
-    ],
-    technologies: ["HTML", "CSS", "JavaScript", "Python"],
-    hobbies: ["Art", "Poetry", "Building Projects"],
-    motto: "Learn. Build. Break. Debug. Repeat."
-};
-```
-
-- 🔭 Building creative and functional web projects.
-- 🌱 Exploring React.js, backend development and Data Structures & Algorithms.
-- 💻 Interested in creating clean, responsive and user-friendly interfaces.
-- 🧠 Learning by building real-world projects and experimenting with code.
-- 🎯 Goal: Grow as a developer and contribute to meaningful projects.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Frontend technologies"/>
+<p align="center">
+  I'm a BCA student with a passion for technology, design and building things for the web.
+  <br/>
+  I love experimenting with ideas, learning new technologies and turning concepts into real projects.
 </p>
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,c" alt="Programming languages"/>
-</p>
-
-### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend technologies"/>
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vite" alt="Developer tools"/>
+<p align="center">
+  💻 Frontend Development &nbsp; • &nbsp; 🎨 UI Design
+  <br/>
+  🧠 Problem Solving &nbsp; • &nbsp; 🚀 Continuous Learning
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">⚙️ &nbsp; MY TECH UNIVERSE</h2>
 
-| Project | Description | Tech |
-|---|---|---|
-| 🎬 **CineWave** | A cinematic movie-streaming interface | HTML, CSS, JavaScript |
-| 🛍️ **GlamCart** | E-commerce frontend experience | HTML, CSS, JavaScript |
-| 🎧 **EchoVerse** | Creative web experience | Web Technologies |
-| 🕒 **Dreamy Digital Clock** | Digital clock and time-based interface | HTML, CSS, JavaScript |
-| 🧮 **Attendance Calculator** | Attendance calculation utility | Web Technologies |
-| ⌨️ **Keycode Teller** | Interactive keyboard event detector | JavaScript |
+<h4 align="center">FRONTEND</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" />
+</p>
+
+<h4 align="center">PROGRAMMING</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,c&theme=dark" />
+</p>
+
+<h4 align="center">BACKEND & DATABASE</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
+</p>
+
+<h4 align="center">TOOLS & PLATFORMS</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vite&theme=dark" />
+</p>
+
+---
+
+<h2 align="center">🚀 &nbsp; SOME THINGS I'VE BUILT</h2>
+
+<p align="center">
+  <a href="https://github.com/RakshitaVerse/CineWave">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=CineWave&theme=tokyonight&hide_border=true"/>
+  </a>
+  <a href="https://github.com/RakshitaVerse/EchoVerse">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=EchoVerse&theme=tokyonight&hide_border=true"/>
+  </a>
+  <a href="https://github.com/RakshitaVerse/GlamCart">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=GlamCart&theme=tokyonight&hide_border=true"/>
+  </a>
+  <a href="https://github.com/RakshitaVerse/Dreamy_Digital_Clock">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=Dreamy_Digital_Clock&theme=tokyonight&hide_border=true"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/RakshitaVerse?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-E50914?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+<h2 align="center">📊 &nbsp; GITHUB ACTIVITY</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RakshitaVerse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakshitaVerse&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RakshitaVerse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakshitaVerse&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=RakshitaVerse&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=RakshitaVerse&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RakshitaVerse&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RakshitaVerse&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
 ---
 
-## 🎯 Current Focus
+<h2 align="center">🌱 &nbsp; CURRENTLY EXPLORING</h2>
 
-- Strengthening JavaScript and React fundamentals.
-- Practising DSA using C++.
-- Exploring backend development with Node.js and Express.
-- Building portfolio-worthy projects.
-- Improving problem-solving and development skills.
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Exploring-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js-Learning-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-DSA-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-Always_On-E50914?style=flat-square"/>
+</p>
+
+<p align="center">
+  <i>Learning something new, building something better, every day.</i>
+</p>
 
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">🌐 &nbsp; LET'S CONNECT</h2>
 
-<p align="left">
-  <a href="https://portfolio-rakshiverse.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+<p align="center">
+  <a href="https://github.com/RakshitaVerse">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/rakshita-gupta-958617376/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/rakshita-gupta-958617376/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://portfolio-rakshiverse.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="mailto:rakshitagupta066@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/RakshitaVerse">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
----
+<br/>
 
 <p align="center">
-  <b>💡 Think. Code. Create. Repeat.</b>
+  <b>「 CODE • CREATE • REPEAT 」</b>
   <br/>
-  <i>Building today what I once imagined.</i>
+  <sub>Somewhere between logic and creativity, you'll find me.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:E50914&height=100&section=footer"/>
 </p>

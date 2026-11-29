@@ -125,12 +125,18 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RakshitaVerse&amp;theme=react-dark&amp;bg_color=0d1117&amp;color=e6edf3&amp;line=ff4fd8&amp;point=22d3ee&amp;area=true&amp;area_color=ff4fd8&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Signal&amp;height=260" width="100%" alt="GitHub contribution activity graph" />
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RakshitaVerse&theme=react-dark&bg_color=0d1117&color=e6edf3&line=ff4fd8&point=22d3ee&area=true&hide_border=true&custom_title=Contribution%20Signal&height=260" width="100%" alt="Rakshita's GitHub contribution activity graph" />
+
+</div>
+
 
 <br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=RakshitaVerse&amp;theme=radical&amp;column=6&amp;row=1&amp;margin-w=12&amp;margin-h=8" alt="GitHub trophies" />
-
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=RakshitaVerse&amp;theme=radical&amp;column=6&amp;row=1&amp;margin-w=12&amp;margin-h=8" alt="GitHub trophies" />
+</p>
 </div>
 
 ---

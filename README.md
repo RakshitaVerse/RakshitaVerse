@@ -1,187 +1,116 @@
-<!-- ANIMATED HEADER -->
-<p align="center">
-  <img src="./assets/header.gif" width="100%" alt="RakshitaVerse"/>
-</p>
-
-<!-- INTRODUCTION -->
 <div align="center">
 
-# RAKSHITA GUPTA
+<img src="./assets/header.png" width="100%" alt="Neon cyberpunk banner for Rakshita's GitHub profile" />
 
-### `DEVELOPER` · `CREATOR` · `TECH ENTHUSIAST`
+<h1>👋 Hi, I'm Rakshita</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=E50914&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality.;Turning+Coffee+Into+Code.;Exploring+The+World+Of+Technology.;Learning.+Building.+Evolving." />
+<p><strong><code>@RakshitaVerse</code></strong> &nbsp;·&nbsp; India / the open web</p>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1300&amp;color=ff4fd8&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=52&amp;lines=Web%20Developer%20%C2%B7%20Designer%20%C2%B7%20Artist%20%26%20Poet%3BPoetry%20%C3%97%20Pixels%20%C3%97%20Purposeful%20Logic%3BDesign%20systems%2C%20art%20%26%20the%20open%20web%3BStill%20curious.%20Still%20compiling." alt="Animated role captions" />
 
 <p>
-  <a href="https://portfolio-rakshiverse.netlify.app/">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-E50914?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://github.com/RakshitaVerse?tab=repositories">
-    <img src="https://img.shields.io/badge/MY%20PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <a href="https://github.com/RakshitaVerse"><img src="https://img.shields.io/badge/Status-Open%20to%20create-ff4fd8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Status" /></a>
+  <a href="https://portfolio-rakshiverse.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live-ff4fd8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/RakshitaVerse"><img src="https://img.shields.io/badge/GitHub-RakshitaVerse-ff4fd8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=RakshitaVerse&style=for-the-badge&color=E50914&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=RakshitaVerse&amp;label=Profile%20views&amp;color=ff4fd8&amp;style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-<h2 align="center">◈ WHO AM I?</h2>
+## 💻 &nbsp;<code>~/identity.log</code>
 
 <table>
-<tr>
-<td width="65%" valign="middle">
+  <tr>
+    <td width="58%" valign="top">
 
-### Hey, I'm Rakshita! 👋
+<blockquote><p>✦ <em>A still from a world where wonder compiles.</em></p></blockquote>
 
-A BCA student, frontend developer in progress and technology enthusiast who loves creating things for the web.
+<ul>
+  <li>🔭 <b>NOW</b> &nbsp;→&nbsp; Building myself, one commit at a time — and shipping poetic interfaces.</li>
+  <li>🌱 <b>LEARNING</b> &nbsp;→&nbsp; React, TypeScript, design systems &amp; creative coding</li>
+  <li>💬 <b>ASK ME</b> &nbsp;→&nbsp; Web design, frontend architecture, poetry, or digital creativity</li>
+  <li>🛠️ <b>BUILDING WITH</b> &nbsp;→&nbsp; Logic, language &amp; a little wonder</li>
+</ul>
 
-I enjoy combining logic with creativity — from designing interfaces to building interactive applications.
+<pre><code>while (curious) {
+  design();
+  build();
+  write();
+  ship();
+}</code></pre>
 
-- 💻 Passionate about Web Development
-- 🎨 Interested in UI/UX and creative design
-- 🧠 Practising DSA with C++
-- ⚡ Exploring React and backend development
-- 🚀 Always experimenting with new ideas
+    </td>
+    <td width="42%" align="center" valign="middle">
 
-**My philosophy:** Learn something. Build something. Improve something.
+<img src="./assets/avatar.png" width="185" alt="Rakshita's cyberpunk illustrated avatar" style="border-radius: 50%; border: 3px solid #22d3ee; box-shadow: 0 0 24px #ff4fd8;" />
 
-</td>
-<td width="35%" align="center" valign="middle">
+<p><strong>Web Developer · Designer · Artist &amp; Poet</strong></p>
 
-<img src="./ghibli_circle.png" width="220" alt="Rakshita avatar"/>
+<p><sub>art / interface / interaction / ink</sub></p>
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
----
+## ⚙️ &nbsp;<code>~/stack.executable</code>
 
-<!-- TECH STACK -->
-<h2 align="center">◈ TECH STACK & TOOLKIT</h2>
-
-<p align="center"><b>FRONTEND</b></p>
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html" width="46" height="46" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" width="46" height="46" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="46" height="46" alt="Bootstrap" title="Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="46" height="46" alt="Tailwind" title="Tailwind" />
+  <img src="https://skillicons.dev/icons?i=js" width="46" height="46" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts" width="46" height="46" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=react" width="46" height="46" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=py" width="46" height="46" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=git" width="46" height="46" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="46" height="46" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=figma" width="46" height="46" alt="Figma" title="Figma" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="46" height="46" alt="VS Code" title="VS Code" />
 </p>
 
-<p align="center"><b>PROGRAMMING LANGUAGES</b></p>
+<p align="center"><sub>Interfaces · design systems · creative code · open web</sub></p>
+
+## 📡 &nbsp;<code>~/open_channels</code>
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,c&theme=dark"/>
+  <a href="https://github.com/RakshitaVerse"><img src="https://img.shields.io/badge/GitHub-Explore-ff4fd8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://portfolio-rakshiverse.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-RakshiVerse-ff4fd8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:rakshitagupta066@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-ff4fd8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rakshita-gupta-958617376/"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff4fd8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<p align="center"><b>BACKEND & DATABASE</b></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/>
-</p>
-
-<p align="center"><b>TOOLS & PLATFORMS</b></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vite&theme=dark"/>
-</p>
-
----
-
-<!-- PROJECTS -->
-<h2 align="center">◈ SELECTED PROJECTS</h2>
+## 📊 &nbsp;<code>~/telemetry</code>
 
 <p align="center">
-  <i>A few things I've designed, developed and brought to life.</i>
-</p>
-
-<p align="center">
-<a href="https://github.com/RakshitaVerse/CineWave">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=CineWave&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/RakshitaVerse/GlamCart">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=GlamCart&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/RakshitaVerse/EchoVerse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=EchoVerse&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/RakshitaVerse/Dreamy_Digital_Clock">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RakshitaVerse&repo=Dreamy_Digital_Clock&theme=tokyonight&hide_border=true"/>
-</a>
+  <img src="https://github-readme-stats.vercel.app/api?username=RakshitaVerse&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;title_color=ff4fd8&amp;icon_color=22d3ee&amp;text_color=e6edf3&amp;bg_color=0d1117&amp;border_radius=12&amp;include_all_commits=true" width="49%" alt="Rakshita's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakshitaVerse&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;title_color=ff4fd8&amp;text_color=e6edf3&amp;bg_color=0d1117&amp;border_radius=12&amp;langs_count=8" width="49%" alt="Rakshita's most used languages" />
 </p>
 
 <p align="center">
-<a href="https://github.com/RakshitaVerse?tab=repositories">
-<img src="https://img.shields.io/badge/DISCOVER%20MORE%20PROJECTS-E50914?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+  <img src="https://streak-stats.demolab.com/?user=RakshitaVerse&amp;theme=radical&amp;hide_border=true&amp;background=0d1117&amp;border=30363d&amp;stroke=30363d&amp;ring=22d3ee&amp;fire=ff4fd8&amp;currStreakNum=ff4fd8&amp;sideNums=22d3ee&amp;currStreakLabel=e6edf3&amp;sideLabels=e6edf3&amp;dates=8b949e" alt="Rakshita's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RakshitaVerse&amp;theme=react-dark&amp;bg_color=0d1117&amp;color=e6edf3&amp;line=ff4fd8&amp;point=22d3ee&amp;area=true&amp;area_color=ff4fd8&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Signal&amp;height=260" width="100%" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=RakshitaVerse&amp;theme=radical&amp;column=6&amp;row=1&amp;margin-w=12&amp;margin-h=8" alt="GitHub trophies" />
 </p>
 
 ---
 
-<!-- GITHUB STATS -->
-<h2 align="center">◈ GITHUB STATISTICS</h2>
+<div align="center">
 
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RakshitaVerse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakshitaVerse&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+<blockquote>
+  <h3>✦ <em>“Design is poetry the user can touch. Code is the rhythm it follows.”</em></h3>
+  <p>— Rakshita 🌙</p>
+</blockquote>
 
-<p align="center">
-<img width="75%" src="https://streak-stats.demolab.com?user=RakshitaVerse&theme=tokyonight&hide_border=true"/>
-</p>
+<p><sub>Built with <b>markdown</b>, <b>curiosity</b> &amp; an unreasonable amount of <b>neon</b>.</sub></p>
 
-<h3 align="center">CONTRIBUTION GRAPH</h3>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RakshitaVerse&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>
-
----
-
-<!-- CURRENTLY LEARNING -->
-<h2 align="center">◈ CURRENTLY IN MY WORKSPACE</h2>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React.js-Exploring-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-Learning-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-DSA-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
-
-<p align="center">
-  <img
-    src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif"
-    width="400"
-    alt="Coding in Peace"
-  />
-</p>
-
-<p align="center">
-<i>Debugging today. Developing tomorrow. Dreaming always.</i>
-</p>
-
----
-
-<!-- CONNECT -->
-<h2 align="center">◈ LET'S CONNECT</h2>
-
-<p align="center">
-<a href="https://github.com/RakshitaVerse">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/rakshita-gupta-958617376/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://portfolio-rakshiverse.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="mailto:rakshitagupta066@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
-<br/>
-
-<!-- ANIMATED FOOTER -->
-<p align="center">
-<b>CODE. CREATE. INNOVATE.</b>
-<br/>
-<i>Somewhere between logic and imagination, you'll find me.</i>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:E50914&height=130&section=footer" width="100%"/>
+</div>

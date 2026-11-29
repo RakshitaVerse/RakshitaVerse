@@ -49,7 +49,7 @@
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="avatar.png" width="185" alt="Rakshita's cyberpunk illustrated avatar" />
+<img src="avatar-circular.png" width="185" alt="Rakshita's cyberpunk illustrated avatar" />
 
 <p><strong>Web Developer · Designer · Artist &amp; Poet</strong></p>
 <p><sub>art / interface / interaction / ink</sub></p>
